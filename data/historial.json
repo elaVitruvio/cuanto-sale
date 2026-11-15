@@ -120,8 +120,7 @@
   "u": [
    0.49,
    "kilo"
-  ],
-  "visto": "2026-11-14"
+  ]
  },
  "2026-11-16": {
   "n": "Ketchup Hellmann's",
@@ -132,13 +131,13 @@
   "c": "#D23B2E",
   "a": "#fff",
   "r": "aderezos",
-  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.683 sucursales de CABA y provincia de Buenos Aires · 13/11/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.680 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
   "ean": "7794000006164",
   "u": [
    0.5,
    "kilo"
   ],
-  "visto": "2026-11-14"
+  "visto": "2026-11-15"
  },
  "2026-11-17": {
   "n": "Queso crema Casancrem",
@@ -149,13 +148,13 @@
   "c": "#fff",
   "a": "#3A7BD5",
   "r": "lacteos",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.682 sucursales de CABA y provincia de Buenos Aires · 13/11/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.684 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
   "ean": "7791337061361",
   "u": [
    0.29,
    "kilo"
   ],
-  "visto": "2026-11-14"
+  "visto": "2026-11-15"
  },
  "2026-11-18": {
   "n": "Galletitas Saladix sabor jamón",
@@ -166,9 +165,9 @@
   "c": "#D23B2E",
   "a": "#F2C46B",
   "r": "snacks",
-  "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.756 sucursales de CABA y provincia de Buenos Aires · 13/11/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.756 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
   "ean": "7790580716707",
-  "visto": "2026-11-14"
+  "visto": "2026-11-15"
  },
  "2026-11-19": {
   "n": "Baño de repostería Águila",
@@ -178,9 +177,9 @@
   "c": "#6B3A1E",
   "a": "#F2C230",
   "r": "reposteria",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.254 sucursales de CABA y provincia de Buenos Aires · 13/11/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.253 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
   "ean": "7790580131470",
-  "visto": "2026-11-14"
+  "visto": "2026-11-15"
  },
  "2026-11-20": {
   "n": "Aceite de oliva Natura",
@@ -191,13 +190,13 @@
   "c": "#7A8F2A",
   "a": "#F2C230",
   "r": "aderezos",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.626 sucursales de CABA y provincia de Buenos Aires · 13/11/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.623 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
   "ean": "7790272008394",
   "u": [
    0.5,
    "litro"
   ],
-  "visto": "2026-11-14"
+  "visto": "2026-11-15"
  },
  "2026-11-21": {
   "n": "Pepsi",
@@ -208,11 +207,28 @@
   "c": "#3A1D12",
   "a": "#1F4FA3",
   "r": "bebidas",
-  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.727 sucursales de CABA y provincia de Buenos Aires · 13/11/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.714 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
   "ean": "7791813888413",
   "u": [
    1.5,
    "litro"
+  ],
+  "visto": "2026-11-15"
+ },
+ "2026-11-22": {
+  "n": "Maizena",
+  "d": "500 g",
+  "g": "cuchara",
+  "p": 4213,
+  "k": "box",
+  "c": "#F2C230",
+  "a": "#D23B2E",
+  "r": "reposteria",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.716 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+  "ean": "7794000007468",
+  "u": [
+   0.5,
+   "kilo"
   ]
  }
 }
