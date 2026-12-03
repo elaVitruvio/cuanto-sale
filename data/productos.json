@@ -1,147 +1,123 @@
 {
- "fecha": "2026-11-14",
+ "fecha": "2026-12-02",
  "fuente": "Precios Claros – Base SEPA, Secretaría de Comercio (datos.produccion.gob.ar), CC BY 4.0",
  "agenda": {
-  "2026-11-14": {
-   "n": "Paliqueso Pehuamar",
-   "d": "165 g",
-   "g": "queso",
-   "p": 3800,
-   "k": "chips",
-   "c": "#F28C28",
-   "a": "#1F4FA3",
+  "2026-12-03": {
+   "n": "Galletitas Chocolinas",
+   "d": "250 g",
+   "g": "chocolate",
+   "p": 2824,
+   "k": "roll",
+   "c": "#6B3A1E",
+   "a": "#3A7BD5",
    "r": "snacks",
-   "s": "Precios Claros (SEPA) · precio típico en 7 cadenas · 1.635 sucursales de CABA y provincia de Buenos Aires · 12/11/2026",
-   "ean": "7790310985526"
-  },
-  "2026-11-15": {
-   "n": "Polenta Prestopronta",
-   "d": "490 g",
-   "g": "choclo",
-   "p": 1768,
-   "k": "box",
-   "c": "#F2C230",
-   "a": "#D23B2E",
-   "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.732 sucursales de CABA y provincia de Buenos Aires · 13/11/2026",
-   "ean": "7790580138738",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.740 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7790040143234",
    "u": [
-    0.49,
+    0.25,
     "kilo"
    ]
   },
-  "2026-11-16": {
-   "n": "Ketchup Hellmann's",
-   "d": "500 g",
-   "g": "tomate",
-   "p": 4698,
-   "k": "squeeze",
+  "2026-12-04": {
+   "n": "Yerba Taragüí",
+   "d": "1 kg",
+   "p": 5749,
+   "k": "yerba",
+   "c": "#D23B2E",
+   "a": "#3E8E41",
+   "r": "desayuno",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.749 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7790387013610"
+  },
+  "2026-12-05": {
+   "n": "Polvo para hornear Royal",
+   "d": "50 g",
+   "g": "nube",
+   "p": 1840,
+   "k": "tin",
    "c": "#D23B2E",
    "a": "#fff",
-   "r": "aderezos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.680 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7794000006164",
-   "u": [
-    0.5,
-    "kilo"
-   ]
+   "r": "reposteria",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.644 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7622201464882"
   },
-  "2026-11-17": {
-   "n": "Queso crema Casancrem",
-   "d": "290 g",
-   "g": "queso",
-   "p": 6235,
-   "k": "tub",
+  "2026-12-06": {
+   "n": "Yogur firme Ser de vainilla",
+   "d": "190 g",
+   "g": "leche",
+   "p": 3139,
+   "k": "cup",
+   "c": "#fff",
+   "a": "#7DBE3A",
+   "r": "lacteos",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.726 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7791337007246"
+  },
+  "2026-12-07": {
+   "n": "Hamburguesas Paty clásicas",
+   "d": "4 u. · 320 g",
+   "g": "burger",
+   "p": 9990,
+   "k": "brick",
+   "c": "#D23B2E",
+   "a": "#F2C230",
+   "r": "frescos",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.720 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7790670050650"
+  },
+  "2026-12-08": {
+   "n": "Jabón Dove Cuida y Protege",
+   "d": "90 g",
+   "g": "gota",
+   "p": 2739,
+   "k": "box",
    "c": "#fff",
    "a": "#3A7BD5",
-   "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.684 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7791337061361",
-   "u": [
-    0.29,
-    "kilo"
-   ]
+   "r": "higiene",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.757 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7891150075382"
   },
-  "2026-11-18": {
-   "n": "Galletitas Saladix sabor jamón",
-   "d": "100 g",
-   "g": "galleta",
-   "p": 1900,
-   "k": "chips",
-   "c": "#D23B2E",
-   "a": "#F2C46B",
-   "r": "snacks",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.756 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790580716707"
-  },
-  "2026-11-19": {
-   "n": "Baño de repostería Águila",
-   "d": "150 g",
-   "p": 4770,
-   "k": "bar",
-   "c": "#6B3A1E",
-   "a": "#F2C230",
-   "r": "reposteria",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.253 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790580131470"
-  },
-  "2026-11-20": {
-   "n": "Aceite de oliva Natura",
-   "d": "500 ml",
-   "g": "aceite",
-   "p": 14890,
-   "k": "bottle",
-   "c": "#7A8F2A",
-   "a": "#F2C230",
-   "r": "aderezos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.623 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790272008394",
-   "u": [
-    0.5,
-    "litro"
-   ]
-  },
-  "2026-11-21": {
-   "n": "Pepsi",
-   "d": "1,5 L",
-   "g": "cola",
-   "p": 3890,
-   "k": "petl",
-   "c": "#3A1D12",
-   "a": "#1F4FA3",
-   "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.714 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7791813888413",
-   "u": [
-    1.5,
-    "litro"
-   ]
-  },
-  "2026-11-22": {
-   "n": "Maizena",
-   "d": "500 g",
-   "g": "cuchara",
-   "p": 4213,
-   "k": "box",
-   "c": "#F2C230",
+  "2026-12-09": {
+   "n": "Leche entera Tregar larga vida",
+   "d": "1 L",
+   "g": "leche",
+   "p": 2550,
+   "k": "tetra",
+   "c": "#fff",
    "a": "#D23B2E",
-   "r": "reposteria",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.716 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7794000007468",
-   "u": [
-    0.5,
-    "kilo"
-   ]
+   "r": "lacteos",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.184 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7793913001822"
+  },
+  "2026-12-10": {
+   "n": "Aromatizante Glade lavanda",
+   "d": "360 ml",
+   "g": "flor",
+   "p": 4409,
+   "k": "aerosol",
+   "c": "#8a5aa0",
+   "a": "#fff",
+   "r": "limpieza",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.592 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7790520998262"
   }
  },
  "jugados": [
   "7790070432971",
+  "7790272008394",
   "7790290101602",
   "7790310985526",
   "7790387015317",
+  "7790580131470",
+  "7790580138738",
+  "7790580716707",
   "7791293049502",
+  "7791337061361",
+  "7791813888413",
   "7793253003548",
   "7794000006072",
+  "7794000006164",
+  "7794000007468",
   "7798085681834"
  ],
  "productos": [
@@ -153,7 +129,7 @@
    "c": "#1F4FA3",
    "a": "#F2C230",
    "r": "golosinas",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.735 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 7 cadenas · 1.718 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "0000077953124",
    "diario": false
   },
@@ -161,24 +137,24 @@
    "n": "Tic Tac naranja",
    "d": "16 g",
    "g": "naranja",
-   "p": 1072,
+   "p": 1050,
    "k": "tictac",
    "c": "#FDE3C2",
    "a": "#F28C28",
    "r": "golosinas",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.665 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.670 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "0000078600027",
    "diario": false
   },
   {
    "n": "Ferrero Rocher",
    "d": "3 bombones · 37,5 g",
-   "p": 3589,
+   "p": 3679,
    "k": "roll",
    "c": "#F4F1E8",
    "a": "#C9A640",
    "r": "golosinas",
-   "s": "Precios Claros (SEPA) · precio típico en 7 cadenas · 1.651 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 7 cadenas · 1.656 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "0000078909434"
   },
   {
@@ -190,7 +166,7 @@
    "c": "#fff",
    "a": "#D23B2E",
    "r": "golosinas",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.746 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.693 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "0000080052760",
    "diario": false
   },
@@ -198,12 +174,12 @@
    "n": "Red Bull en lata",
    "d": "355 ml",
    "g": "sol",
-   "p": 4970,
+   "p": 5150,
    "k": "can",
    "c": "#C8D2E0",
    "a": "#1F4FA3",
    "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.615 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.623 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "0000090435225",
    "u": [
     0.355,
@@ -215,25 +191,13 @@
    "n": "Shampoo Head & Shoulders",
    "d": "180 ml",
    "g": "ola",
-   "p": 8238,
+   "p": 8239,
    "k": "squeeze",
    "c": "#1F4FA3",
    "a": "#fff",
    "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 7 cadenas · 1.297 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 7 cadenas · 1.302 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7500435249355"
-  },
-  {
-   "n": "Pasta dental Colgate Triple Acción",
-   "d": "90 g",
-   "g": "hoja",
-   "p": 4239,
-   "k": "tube",
-   "c": "#D23B2E",
-   "a": "#1F4FA3",
-   "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.750 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7509546686523"
   },
   {
    "n": "Polvo para hornear Royal",
@@ -244,20 +208,21 @@
    "c": "#D23B2E",
    "a": "#fff",
    "r": "reposteria",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.644 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.644 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7622201464882"
   },
   {
    "n": "Galletitas Oreo",
    "d": "118 g",
    "g": "sandwich",
-   "p": 2639,
+   "p": 2640,
    "k": "roll",
    "c": "#1F4FA3",
    "a": "#1d1b1a",
    "r": "snacks",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.723 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7622201735296"
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.724 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7622201735296",
+   "diario": false
   },
   {
    "n": "Galletitas Pepitos",
@@ -268,31 +233,44 @@
    "c": "#1F4FA3",
    "a": "#E9C48A",
    "r": "snacks",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.762 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.726 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7622201735906"
+  },
+  {
+   "n": "Galletitas Cerealitas",
+   "d": "212 g",
+   "g": "arroz",
+   "p": 2389,
+   "k": "roll",
+   "c": "#3E8E41",
+   "a": "#F2C230",
+   "r": "snacks",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.744 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7622201736033",
+   "diario": false
   },
   {
    "n": "Galletitas Duquesa",
    "d": "115 g",
    "g": "galleta",
-   "p": 1690,
+   "p": 1699,
    "k": "roll",
    "c": "#8E1B3A",
    "a": "#F5E6C8",
    "r": "snacks",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.720 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.723 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7622300742645"
   },
   {
    "n": "Toallitas Siempre Libre",
    "d": "",
    "g": "flor",
-   "p": 2539,
+   "p": 2516,
    "k": "pillow",
    "c": "#F4A6C0",
    "a": "#fff",
    "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.935 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.939 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790010002769",
    "diario": false
   },
@@ -304,7 +282,7 @@
    "c": "#8B5A2B",
    "a": "#F2C230",
    "r": "golosinas",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.732 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.733 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790040133587"
   },
   {
@@ -316,7 +294,7 @@
    "c": "#6B3A1E",
    "a": "#3A7BD5",
    "r": "snacks",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.747 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.740 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790040143234",
    "u": [
     0.25,
@@ -327,13 +305,14 @@
    "n": "Galletitas Traviata",
    "d": "540 g · paquete familiar",
    "g": "galleta",
-   "p": 3519,
+   "p": 3490,
    "k": "box",
    "c": "#F2C230",
    "a": "#D23B2E",
    "r": "snacks",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.747 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790040144095"
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.741 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7790040144095",
+   "diario": false
   },
   {
    "n": "Aceite de girasol Cocinero",
@@ -344,7 +323,7 @@
    "c": "#F2C230",
    "a": "#3E8E41",
    "r": "aderezos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.760 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.755 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790060023684",
    "u": [
     1.5,
@@ -355,12 +334,12 @@
    "n": "Algodón Estrella clásico",
    "d": "75 g",
    "g": "nube",
-   "p": 1489,
+   "p": 1499,
    "k": "bag",
    "c": "#fff",
    "a": "#3A7BD5",
    "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.859 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.908 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790064000261",
    "diario": false
   },
@@ -373,7 +352,7 @@
    "c": "#F28C28",
    "a": "#fff",
    "r": "frescos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.634 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.617 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790070034410",
    "u": [
     0.4,
@@ -389,7 +368,7 @@
    "c": "#F2C230",
    "a": "#1F4FA3",
    "r": "frescos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.591 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.583 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790070036599",
    "u": [
     0.4,
@@ -400,12 +379,12 @@
    "n": "Fideos Matarazzo tirabuzón",
    "d": "500 g",
    "g": "fideo",
-   "p": 2197,
+   "p": 2199,
    "k": "pasta",
    "c": "#D23B2E",
    "a": "#F2C230",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.763 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.751 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790070336293",
    "u": [
     0.5,
@@ -417,12 +396,12 @@
    "n": "Tallarines n.º 5 Matarazzo",
    "d": "500 g",
    "g": "fideo",
-   "p": 2197,
+   "p": 2199,
    "k": "pasta",
    "c": "#2A5DB0",
    "a": "#fff",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.757 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.765 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790070336316",
    "u": [
     0.5,
@@ -433,12 +412,12 @@
    "n": "Spaghetti n.º 7 Lucchetti",
    "d": "500 g",
    "g": "tira",
-   "p": 1779,
+   "p": 1849,
    "k": "pasta",
    "c": "#F2C230",
    "a": "#1F4FA3",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.735 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.746 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790070336385",
    "u": [
     0.5,
@@ -454,19 +433,19 @@
    "c": "#8B5A2B",
    "a": "#F2C230",
    "r": "reposteria",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.767 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.762 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790070432971"
   },
   {
    "n": "Arroz parboil Gallo Oro",
    "d": "500 g",
    "g": "arroz",
-   "p": 1570,
+   "p": 1649,
    "k": "bag",
    "c": "#F4F1E8",
    "a": "#D4A017",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.624 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.744 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790070433114",
    "u": [
     0.5,
@@ -476,12 +455,12 @@
   {
    "n": "Premezcla chipá Lucchetti",
    "d": "400 g",
-   "p": 5999,
+   "p": 6170,
    "k": "box",
    "c": "#F7C62A",
    "a": "#D23B2E",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.687 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.709 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790070562074",
    "u": [
     0.4,
@@ -493,12 +472,12 @@
    "n": "Harina leudante Blancaflor",
    "d": "1 kg",
    "g": "espiga",
-   "p": 2294,
+   "p": 2289,
    "k": "bag",
    "c": "#F5E6C8",
    "a": "#D23B2E",
    "r": "reposteria",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.701 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.483 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790070562180"
   },
   {
@@ -510,7 +489,7 @@
    "c": "#fff",
    "a": "#D23B2E",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.694 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.734 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790070562258",
    "diario": false
   },
@@ -518,12 +497,12 @@
    "n": "Ravioles de jamón y muzzarella La Salteña",
    "d": "450 g",
    "g": "queso",
-   "p": 4430,
+   "p": 4550,
    "k": "pillow",
    "c": "#3E8E41",
    "a": "#F2C230",
    "r": "frescos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.528 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 7 cadenas · 1.518 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790070621870",
    "u": [
     0.45,
@@ -534,12 +513,12 @@
    "n": "Tapas para empanadas de hojaldre La Salteña",
    "d": "12 u. · 330 g",
    "g": "empanada",
-   "p": 2535,
+   "p": 2600,
    "k": "disc",
    "c": "#F2C230",
    "a": "#D23B2E",
    "r": "frescos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.573 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.600 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790070622013"
   },
   {
@@ -551,7 +530,7 @@
    "c": "#D9C46A",
    "a": "#fff",
    "r": "alcohol",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.684 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.631 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790070760555",
    "u": [
     0.75,
@@ -568,19 +547,19 @@
    "c": "#F5E6C8",
    "a": "#8B5A2B",
    "r": "desayuno",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.469 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.688 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790071090231"
   },
   {
    "n": "Sal fina Celusal",
    "d": "500 g",
    "g": "sal",
-   "p": 1949,
+   "p": 2000,
    "k": "box",
    "c": "#3A7BD5",
    "a": "#fff",
    "r": "aderezos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.744 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.731 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790072002080",
    "u": [
     0.5,
@@ -588,17 +567,16 @@
    ]
   },
   {
-   "n": "Vinagre de alcohol Menoyo",
+   "n": "Lavandina Ayudín",
    "d": "1 L",
-   "g": "hoja",
-   "p": 1875,
-   "k": "pet",
-   "c": "#F1EFE6",
-   "a": "#D23B2E",
-   "r": "aderezos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.473 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790130000058",
-   "diario": false
+   "g": "burbuja",
+   "p": 1575,
+   "k": "jug",
+   "c": "#F4F4F4",
+   "a": "#3A7BD5",
+   "r": "limpieza",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.758 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7790132098459"
   },
   {
    "n": "Té La Virginia",
@@ -609,7 +587,7 @@
    "c": "#D23B2E",
    "a": "#F2C230",
    "r": "desayuno",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.729 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.756 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790150211939"
   },
   {
@@ -621,19 +599,19 @@
    "c": "#6B3A1E",
    "a": "#F2C230",
    "r": "reposteria",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.747 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.748 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790150610305",
    "diario": false
   },
   {
    "n": "Papel higiénico Higienol Fresh",
    "d": "120 m",
-   "p": 2648,
+   "p": 2600,
    "k": "rolls",
    "c": "#B9E3C6",
    "a": "#3E8E41",
    "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.590 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.666 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790250016182"
   },
   {
@@ -645,7 +623,7 @@
    "c": "#7A8F2A",
    "a": "#F2C230",
    "r": "aderezos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.623 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.705 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790272008394",
    "u": [
     0.5,
@@ -661,7 +639,7 @@
    "c": "#2B2B2B",
    "a": "#F2E6C8",
    "r": "alcohol",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.761 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.763 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790290101602",
    "u": [
     0.75,
@@ -677,7 +655,7 @@
    "c": "#F2C230",
    "a": "#D23B2E",
    "r": "snacks",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.755 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.743 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790310985458"
   },
   {
@@ -689,20 +667,8 @@
    "c": "#F28C28",
    "a": "#1F4FA3",
    "r": "snacks",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.732 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.736 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790310985526"
-  },
-  {
-   "n": "Vino Toro tinto",
-   "d": "1 L · tetra",
-   "g": "uva",
-   "p": 2650,
-   "k": "tetra",
-   "c": "#6B1E2E",
-   "a": "#F2C230",
-   "r": "alcohol",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.276 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790314063824"
   },
   {
    "n": "Hamburguesas Swift clásicas",
@@ -712,67 +678,66 @@
    "c": "#1F4FA3",
    "a": "#D23B2E",
    "r": "frescos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.712 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.674 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790360026576",
    "diario": false
   },
   {
    "n": "Yerba Taragüí",
    "d": "1 kg",
-   "p": 5519,
+   "p": 5749,
    "k": "yerba",
    "c": "#D23B2E",
    "a": "#3E8E41",
    "r": "desayuno",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.748 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.749 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790387013610"
   },
   {
    "n": "Yerba Mañanita",
    "d": "1 kg",
-   "p": 5519,
+   "p": 5747,
    "k": "yerba",
    "c": "#F2C230",
    "a": "#3E8E41",
    "r": "desayuno",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.744 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790387015317",
-   "diario": false
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.749 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7790387015317"
   },
   {
    "n": "Mate cocido Taragüí",
    "d": "50 saquitos",
    "g": "taza",
-   "p": 2639,
+   "p": 2609,
    "k": "box",
    "c": "#F5E6C8",
    "a": "#D23B2E",
    "r": "desayuno",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.739 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.742 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790387800067"
   },
   {
    "n": "Desinfectante Lysoform en aerosol",
    "d": "360 ml",
    "g": "destello",
-   "p": 5340,
+   "p": 5309,
    "k": "aerosol",
    "c": "#fff",
    "a": "#1F4FA3",
    "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.892 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.918 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790520995285"
   },
   {
    "n": "Aromatizante Glade lavanda",
    "d": "360 ml",
    "g": "flor",
-   "p": 4339,
+   "p": 4409,
    "k": "aerosol",
    "c": "#8a5aa0",
    "a": "#fff",
    "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.508 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.592 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790520998262"
   },
   {
@@ -784,7 +749,7 @@
    "c": "#7DBE3A",
    "a": "#F2C230",
    "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.576 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.586 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790520998880",
    "u": [
     0.45,
@@ -795,12 +760,12 @@
    "n": "Café Cabrales tostado molido",
    "d": "250 g",
    "g": "cafe",
-   "p": 15890,
+   "p": 16119,
    "k": "bag",
    "c": "#6B3A1E",
    "a": "#F2C230",
    "r": "desayuno",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.758 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.756 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790550022234",
    "u": [
     0.25,
@@ -812,23 +777,23 @@
    "n": "Atún al natural La Campagnola",
    "d": "170 g",
    "g": "pez",
-   "p": 6029,
+   "p": 6150,
    "k": "tinf",
    "c": "#D9D9D9",
    "a": "#1F4FA3",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.745 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.732 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790580131364"
   },
   {
    "n": "Baño de repostería Águila",
    "d": "150 g",
-   "p": 4770,
+   "p": 4779,
    "k": "bar",
    "c": "#6B3A1E",
    "a": "#F2C230",
    "r": "reposteria",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.253 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.265 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790580131470"
   },
   {
@@ -840,7 +805,7 @@
    "c": "#F28C28",
    "a": "#fff",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.712 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.708 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790580132170",
    "u": [
     0.454,
@@ -849,15 +814,32 @@
    "diario": false
   },
   {
+   "n": "Arvejas secas remojadas Arcor",
+   "d": "300 g · lata",
+   "g": "hoja",
+   "p": 1322,
+   "k": "tin",
+   "c": "#D9D9D9",
+   "a": "#3E8E41",
+   "r": "despensa",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.726 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7790580132392",
+   "u": [
+    0.3,
+    "kilo"
+   ],
+   "diario": false
+  },
+  {
    "n": "Polenta Prestopronta",
    "d": "490 g",
    "g": "choclo",
-   "p": 1768,
+   "p": 1769,
    "k": "box",
    "c": "#F2C230",
    "a": "#D23B2E",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.729 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.699 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790580138738",
    "u": [
     0.49,
@@ -873,7 +855,7 @@
    "c": "#D23B2E",
    "a": "#3E8E41",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.748 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.755 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790580138868"
   },
   {
@@ -885,7 +867,7 @@
    "c": "#D9D9D9",
    "a": "#D23B2E",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.534 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.686 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790580567903",
    "u": [
     0.4,
@@ -896,36 +878,36 @@
    "n": "Galletitas Saladix sabor jamón",
    "d": "100 g",
    "g": "galleta",
-   "p": 1900,
+   "p": 1901,
    "k": "chips",
    "c": "#D23B2E",
    "a": "#F2C46B",
    "r": "snacks",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.756 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.745 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790580716707"
   },
   {
    "n": "Hamburguesas Paty clásicas",
    "d": "4 u. · 320 g",
    "g": "burger",
-   "p": 9609,
+   "p": 9990,
    "k": "brick",
    "c": "#D23B2E",
    "a": "#F2C230",
    "r": "frescos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.726 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.720 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790670050650"
   },
   {
    "n": "Salchichas Paty clásicas x6",
    "d": "",
    "g": "salchicha",
-   "p": 2890,
+   "p": 2969,
    "k": "pouch",
    "c": "#D23B2E",
    "a": "#fff",
    "r": "frescos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.729 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.678 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790670052388",
    "diario": false
   },
@@ -933,12 +915,12 @@
    "n": "Salchichas Vienissima",
    "d": "6 u. · 230 g",
    "g": "salchicha",
-   "p": 3350,
+   "p": 3379,
    "k": "vac",
    "c": "#E8F0F7",
    "a": "#D23B2E",
    "r": "frescos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.730 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.717 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790670052401"
   },
   {
@@ -950,19 +932,19 @@
    "c": "#7DBE3A",
    "a": "#F2C230",
    "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.419 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.378 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790740000264"
   },
   {
    "n": "Crema de leche ultra La Serenísima",
    "d": "200 ml",
    "g": "leche",
-   "p": 3785,
+   "p": 3800,
    "k": "minitetra",
    "c": "#fff",
    "a": "#1F4FA3",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.724 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.736 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790742011701",
    "diario": false
   },
@@ -975,7 +957,7 @@
    "c": "#fff",
    "a": "#1F4FA3",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.234 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.239 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790742141309"
   },
   {
@@ -987,12 +969,24 @@
    "c": "#1F4FA3",
    "a": "#fff",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.725 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.720 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790742141705",
    "u": [
     0.33,
     "litro"
    ]
+  },
+  {
+   "n": "Leche La Serenísima entera",
+   "d": "1 L · sachet",
+   "g": "leche",
+   "p": 2225,
+   "k": "pillow",
+   "c": "#fff",
+   "a": "#3A7BD5",
+   "r": "lacteos",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.683 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7790742348302"
   },
   {
    "n": "Leche entera La Serenísima larga vida",
@@ -1003,7 +997,7 @@
    "c": "#fff",
    "a": "#3A7BD5",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.706 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.754 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790742363008"
   },
   {
@@ -1015,7 +1009,7 @@
    "c": "#1F4FA3",
    "a": "#fff",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.659 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.660 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790742373205",
    "u": [
     0.29,
@@ -1023,48 +1017,31 @@
    ]
   },
   {
-   "n": "Dulce de leche La Serenísima",
+   "n": "Dulce de leche Ilolay",
    "d": "400 g",
    "g": "dulce",
-   "p": 4179,
+   "p": 4039,
    "k": "jar",
    "c": "#F5E6C8",
-   "a": "#3A7BD5",
+   "a": "#D23B2E",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.714 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790742625304",
+   "s": "Precios Claros (SEPA) · precio típico en 7 cadenas · 1.595 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7790787153664",
    "u": [
     0.4,
     "kilo"
    ]
   },
   {
-   "n": "Dulce de leche Ilolay",
-   "d": "400 g",
-   "g": "dulce",
-   "p": 3819,
-   "k": "jar",
-   "c": "#F5E6C8",
-   "a": "#D23B2E",
-   "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.609 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790787153664",
-   "u": [
-    0.4,
-    "kilo"
-   ],
-   "diario": false
-  },
-  {
    "n": "Coca-Cola en lata",
    "d": "354 ml",
    "g": "cola",
-   "p": 2700,
+   "p": 2800,
    "k": "can",
    "c": "#C8102E",
    "a": "#fff",
    "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.906 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.911 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790895000232",
    "u": [
     0.354,
@@ -1073,16 +1050,20 @@
    "diario": false
   },
   {
-   "n": "Cepita multifruta",
-   "d": "200 ml · cajita",
-   "g": "frutilla",
-   "p": 1300,
-   "k": "minitetra",
-   "c": "#F28C28",
-   "a": "#3E8E41",
+   "n": "Coca-Cola",
+   "d": "2,25 L",
+   "g": "cola",
+   "p": 6350,
+   "k": "petl",
+   "c": "#3A1D12",
+   "a": "#C8102E",
    "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 11 cadenas · 1.911 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790895000737",
+   "s": "Precios Claros (SEPA) · precio típico en 12 cadenas · 1.795 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7790895000997",
+   "u": [
+    2.25,
+    "litro"
+   ],
    "diario": false
   },
   {
@@ -1094,42 +1075,8 @@
    "c": "#E6EFC9",
    "a": "#D9B80F",
    "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.735 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.668 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790895006715",
-   "u": [
-    1.5,
-    "litro"
-   ],
-   "diario": false
-  },
-  {
-   "n": "Powerade Mountain Blast",
-   "d": "500 ml",
-   "g": "ola",
-   "p": 2200,
-   "k": "pet",
-   "c": "#3A7BD5",
-   "a": "#1d1b1a",
-   "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 11 cadenas · 1.846 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790895640025",
-   "u": [
-    0.5,
-    "litro"
-   ],
-   "diario": false
-  },
-  {
-   "n": "Aquarius de manzana",
-   "d": "1,5 L",
-   "g": "manzana",
-   "p": 3100,
-   "k": "petl",
-   "c": "#BFE3F2",
-   "a": "#7DBE3A",
-   "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.839 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790895640483",
    "u": [
     1.5,
     "litro"
@@ -1140,26 +1087,13 @@
    "n": "Ades de naranja",
    "d": "1 L",
    "g": "naranja",
-   "p": 3649,
+   "p": 3650,
    "k": "tetra",
    "c": "#F28C28",
    "a": "#fff",
    "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.295 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.290 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790895643842"
-  },
-  {
-   "n": "Jugo Cepita de manzana",
-   "d": "1 L",
-   "g": "manzana",
-   "p": 3450,
-   "k": "tetra",
-   "c": "#7DBE3A",
-   "a": "#D23B2E",
-   "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 12 cadenas · 1.694 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790895647017",
-   "diario": false
   },
   {
    "n": "Gancia Americano",
@@ -1170,7 +1104,7 @@
    "c": "#B5462E",
    "a": "#F2C230",
    "r": "alcohol",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.752 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.742 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790950000160",
    "u": [
     0.95,
@@ -1178,48 +1112,31 @@
    ]
   },
   {
-   "n": "Amargo Terma limón Cero",
-   "d": "1,35 L",
-   "g": "limon",
-   "p": 2990,
-   "k": "pet",
-   "c": "#D7E86A",
-   "a": "#3E8E41",
-   "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.754 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7790950133288",
-   "u": [
-    1.35,
-    "litro"
-   ]
-  },
-  {
    "n": "Detergente Magistral limón",
    "d": "300 ml",
    "g": "limon",
-   "p": 3400,
+   "p": 3413,
    "k": "minibottle",
    "c": "#E8E25A",
    "a": "#3E8E41",
    "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.800 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.874 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7790990003022",
    "u": [
     0.3,
     "litro"
-   ],
-   "diario": false
+   ]
   },
   {
    "n": "Sal gruesa Celusal",
    "d": "1 kg",
    "g": "sal",
-   "p": 2879,
+   "p": 2996,
    "k": "pouch",
    "c": "#E6EFF9",
    "a": "#1F4FA3",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.746 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.742 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791004000099",
    "diario": false
   },
@@ -1227,12 +1144,12 @@
    "n": "Vanish líquido color",
    "d": "400 ml",
    "g": "burbujas",
-   "p": 2669,
+   "p": 2856,
    "k": "squeeze",
    "c": "#E8457A",
    "a": "#fff",
    "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.695 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.698 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791130001748",
    "u": [
     0.4,
@@ -1244,12 +1161,12 @@
    "n": "Limpiador Procenex Marina",
    "d": "900 ml",
    "g": "ola",
-   "p": 2620,
+   "p": 2689,
    "k": "jug",
    "c": "#3FA9C9",
    "a": "#fff",
    "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.750 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.743 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791130683661",
    "u": [
     0.9,
@@ -1265,7 +1182,7 @@
    "c": "#2F5A2F",
    "a": "#F2C230",
    "r": "alcohol",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.775 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.775 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791200000626",
    "u": [
     0.75,
@@ -1281,7 +1198,7 @@
    "c": "#CFE8D4",
    "a": "#D23B2E",
    "r": "alcohol",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.745 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.740 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791250002267",
    "u": [
     0.7,
@@ -1297,7 +1214,7 @@
    "c": "#1F4FA3",
    "a": "#D23B2E",
    "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.754 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.763 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791290792012",
    "u": [
     0.8,
@@ -1313,7 +1230,7 @@
    "c": "#3A7BD5",
    "a": "#7DBE3A",
    "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.792 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.870 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791290792814",
    "u": [
     0.8,
@@ -1329,7 +1246,7 @@
    "c": "#E8E22A",
    "a": "#3E8E41",
    "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.840 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.878 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791290794054",
    "u": [
     0.3,
@@ -1341,12 +1258,12 @@
    "n": "Cif crema",
    "d": "500 ml",
    "g": "destello",
-   "p": 4582,
+   "p": 4600,
    "k": "squeeze",
    "c": "#F2C230",
    "a": "#3A7BD5",
    "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.867 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.896 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791290794221",
    "u": [
     0.5,
@@ -1362,7 +1279,7 @@
    "c": "#F7A6A0",
    "a": "#1F4FA3",
    "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.049 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.054 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791290794306",
    "u": [
     0.5,
@@ -1378,7 +1295,7 @@
    "c": "#7DBE3A",
    "a": "#fff",
    "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.848 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.868 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791290795778",
    "diario": false
   },
@@ -1391,7 +1308,7 @@
    "c": "#1F4FA3",
    "a": "#fff",
    "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.968 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.942 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791293043791",
    "diario": false
   },
@@ -1399,12 +1316,12 @@
    "n": "Shampoo Sedal Crema Balance",
    "d": "340 ml",
    "g": "flor",
-   "p": 6384,
+   "p": 6490,
    "k": "squeeze",
    "c": "#F28CB0",
    "a": "#fff",
    "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.956 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.923 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791293045740",
    "u": [
     0.34,
@@ -1420,7 +1337,7 @@
    "c": "#E8B4D0",
    "a": "#fff",
    "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.948 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.919 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791293045948",
    "u": [
     0.34,
@@ -1437,7 +1354,7 @@
    "c": "#2B2B2B",
    "a": "#3A7BD5",
    "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.993 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.980 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791293049502"
   },
   {
@@ -1449,7 +1366,7 @@
    "c": "#C8D2E0",
    "a": "#1F4FA3",
    "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.947 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.949 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791293049557",
    "diario": false
   },
@@ -1457,24 +1374,24 @@
    "n": "Yogur firme Ser de vainilla",
    "d": "190 g",
    "g": "leche",
-   "p": 3135,
+   "p": 3139,
    "k": "cup",
    "c": "#fff",
    "a": "#7DBE3A",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.740 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.726 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791337007246"
   },
   {
    "n": "Chocolatada Cindor",
    "d": "1 L",
    "g": "leche",
-   "p": 8535,
+   "p": 8539,
    "k": "brick",
    "c": "#6B3A1E",
    "a": "#F2C230",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 12 cadenas · 1.956 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 12 cadenas · 1.954 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791337007253",
    "diario": false
   },
@@ -1482,12 +1399,12 @@
    "n": "Actimel frutilla",
    "d": "100 ml",
    "g": "frutilla",
-   "p": 2375,
+   "p": 2390,
    "k": "minibottle",
    "c": "#F4A6C0",
    "a": "#fff",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.746 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.738 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791337007802",
    "diario": false
   },
@@ -1500,7 +1417,7 @@
    "c": "#fff",
    "a": "#E86F8A",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.772 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.767 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791337007819"
   },
   {
@@ -1512,31 +1429,31 @@
    "c": "#6B3A1E",
    "a": "#F5E6C8",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.765 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.766 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791337008106"
   },
   {
    "n": "Serenito con Rocklets",
    "d": "120 g",
    "g": "chocolate",
-   "p": 4115,
+   "p": 4119,
    "k": "cup",
    "c": "#F2C230",
    "a": "#3A7BD5",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.764 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.758 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791337008472"
   },
   {
    "n": "Danonino frutilla",
    "d": "80,5 g",
    "g": "frutilla",
-   "p": 1389,
+   "p": 1400,
    "k": "cup",
    "c": "#F4A6C0",
    "a": "#fff",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.731 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.731 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791337008663",
    "diario": false
   },
@@ -1549,7 +1466,7 @@
    "c": "#FBD0DC",
    "a": "#E86F8A",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.755 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.739 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791337008694"
   },
   {
@@ -1561,7 +1478,7 @@
    "c": "#1F4FA3",
    "a": "#fff",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.679 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.672 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791337010826"
   },
   {
@@ -1573,7 +1490,7 @@
    "c": "#fff",
    "a": "#3A7BD5",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.684 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.673 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7791337061361",
    "u": [
     0.29,
@@ -1581,64 +1498,35 @@
    ]
   },
   {
-   "n": "Margarina Danica Soft",
-   "d": "200 g",
-   "g": "cubo",
-   "p": 2822,
-   "k": "tub",
-   "c": "#F7E27A",
-   "a": "#D23B2E",
-   "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.714 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7791620187761",
-   "diario": false
-  },
-  {
-   "n": "Seven Up",
-   "d": "1,5 L",
-   "g": "burbujas",
-   "p": 3950,
-   "k": "petl",
-   "c": "#2E9E4A",
-   "a": "#F2E14A",
-   "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.746 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7791813444411",
+   "n": "Mayonesa Natura",
+   "d": "500 ml",
+   "g": "huevo",
+   "p": 3175,
+   "k": "pouch",
+   "c": "#fff",
+   "a": "#2E9E4A",
+   "r": "aderezos",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.641 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7791866001364",
    "u": [
-    1.5,
+    0.5,
     "litro"
    ],
    "diario": false
   },
   {
-   "n": "Pepsi",
-   "d": "1,5 L",
-   "g": "cola",
-   "p": 3890,
-   "k": "petl",
-   "c": "#3A1D12",
-   "a": "#1F4FA3",
-   "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.714 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7791813888413",
-   "u": [
-    1.5,
-    "litro"
-   ]
-  },
-  {
-   "n": "Mayonesa Natura",
-   "d": "500 ml",
-   "g": "huevo",
-   "p": 3059,
-   "k": "pouch",
-   "c": "#fff",
+   "n": "Mostaza Natura",
+   "d": "250 ml",
+   "g": "hoja",
+   "p": 1170,
+   "k": "squeeze",
+   "c": "#E8B820",
    "a": "#2E9E4A",
    "r": "aderezos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.751 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7791866001364",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.661 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "7791866004211",
    "u": [
-    0.5,
+    0.25,
     "litro"
    ],
    "diario": false
@@ -1652,7 +1540,7 @@
    "c": "#F7C62A",
    "a": "#D23B2E",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.760 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.748 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7792180001665",
    "u": [
     1.5,
@@ -1669,7 +1557,7 @@
    "c": "#fff",
    "a": "#3E8E41",
    "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.714 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.713 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7792180140708",
    "diario": false
   },
@@ -1677,43 +1565,27 @@
    "n": "Cerveza Quilmes Cristal",
    "d": "1 L · retornable",
    "g": "cerveza",
-   "p": 4649,
+   "p": 4765,
    "k": "bottle",
    "c": "#7A4E1D",
    "a": "#1F4FA3",
    "r": "alcohol",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.666 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.494 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7792798007387"
   },
   {
    "n": "Agua mineral Glaciar",
    "d": "2 L",
    "g": "ola",
-   "p": 3499,
+   "p": 3500,
    "k": "pet",
    "c": "#BFE3F2",
    "a": "#3A7BD5",
    "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.712 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.666 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7792931000039",
    "u": [
     2.0,
-    "litro"
-   ]
-  },
-  {
-   "n": "Limpiador Poett Primavera",
-   "d": "900 ml",
-   "g": "flor",
-   "p": 2760,
-   "k": "jug",
-   "c": "#E7A6D6",
-   "a": "#fff",
-   "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.741 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7793253003548",
-   "u": [
-    0.9,
     "litro"
    ]
   },
@@ -1726,7 +1598,7 @@
    "c": "#F7A928",
    "a": "#D23B2E",
    "r": "desayuno",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.760 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.734 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7793360131516",
    "u": [
     0.39,
@@ -1736,12 +1608,12 @@
   {
    "n": "Yerba Playadito suave",
    "d": "1 kg",
-   "p": 5199,
+   "p": 5208,
    "k": "yerba",
    "c": "#3A7BD5",
    "a": "#3E8E41",
    "r": "desayuno",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.703 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.465 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7793704000928"
   },
   {
@@ -1753,7 +1625,7 @@
    "c": "#fff",
    "a": "#D23B2E",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 772 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.184 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7793913001822"
   },
   {
@@ -1765,7 +1637,7 @@
    "c": "#F5E08A",
    "a": "#3A7BD5",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.760 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.764 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7793940054006"
   },
   {
@@ -1777,7 +1649,7 @@
    "c": "#fff",
    "a": "#1F4FA3",
    "r": "aderezos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.750 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.771 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7794000006072",
    "u": [
     0.475,
@@ -1793,7 +1665,7 @@
    "c": "#D23B2E",
    "a": "#fff",
    "r": "aderezos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.680 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.671 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7794000006164",
    "u": [
     0.5,
@@ -1804,12 +1676,12 @@
    "n": "Ketchup Hellmann's",
    "d": "250 g",
    "g": "tomate",
-   "p": 2799,
+   "p": 2800,
    "k": "squeeze",
    "c": "#C81E27",
    "a": "#fff",
    "r": "aderezos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.742 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.758 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7794000006188",
    "u": [
     0.25,
@@ -1826,7 +1698,7 @@
    "c": "#F2C230",
    "a": "#D23B2E",
    "r": "aderezos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.777 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.745 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7794000006478",
    "u": [
     0.25,
@@ -1842,7 +1714,7 @@
    "c": "#F2C230",
    "a": "#D23B2E",
    "r": "reposteria",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.716 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.737 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7794000007468",
    "u": [
     0.5,
@@ -1853,24 +1725,24 @@
    "n": "Caldo Knorr de gallina",
    "d": "12 cubos",
    "g": "pollo",
-   "p": 3192,
+   "p": 3199,
    "k": "box",
    "c": "#F2C230",
    "a": "#3E8E41",
    "r": "aderezos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.740 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.739 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7794000008540"
   },
   {
    "n": "Manteca Tonadita",
    "d": "200 g",
    "g": "cubo",
-   "p": 4439,
+   "p": 4550,
    "k": "box",
    "c": "#F7E27A",
    "a": "#2E9E4A",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.743 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.735 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7798060850026",
    "diario": false
   },
@@ -1878,12 +1750,12 @@
    "n": "Levité de naranja",
    "d": "500 ml",
    "g": "naranja",
-   "p": 2200,
+   "p": 2210,
    "k": "pet",
    "c": "#FDE3C2",
    "a": "#F28C28",
    "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.369 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 10 cadenas · 1.378 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7798062548655",
    "u": [
     0.5,
@@ -1900,7 +1772,7 @@
    "c": "#F4A6B0",
    "a": "#D23B2E",
    "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.691 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.710 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7798062548679",
    "u": [
     1.5,
@@ -1917,7 +1789,7 @@
    "c": "#4A1020",
    "a": "#F5E6C8",
    "r": "alcohol",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.760 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.774 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7798074864675",
    "u": [
     0.75,
@@ -1933,19 +1805,19 @@
    "c": "#F7A928",
    "a": "#3E8E41",
    "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 11 cadenas · 1.761 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 11 cadenas · 1.634 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7798085681834"
   },
   {
    "n": "Leche descremada 1% Tres Niñas",
    "d": "1 L",
    "g": "leche",
-   "p": 2979,
+   "p": 2980,
    "k": "tetra",
    "c": "#EAF3FB",
    "a": "#2B6CB0",
    "r": "lacteos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.311 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 7 cadenas · 1.740 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7798338290035",
    "diario": false
   },
@@ -1953,12 +1825,12 @@
    "n": "Monster Energy",
    "d": "473 ml",
    "g": "rayo",
-   "p": 3600,
+   "p": 3700,
    "k": "can",
    "c": "#1d1b1a",
    "a": "#7DD13A",
    "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.673 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.663 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7798422620014",
    "u": [
     0.473,
@@ -1975,7 +1847,7 @@
    "c": "#BFE3F2",
    "a": "#D23B2E",
    "r": "bebidas",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.734 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.745 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7799155000197",
    "u": [
     2.0,
@@ -1991,25 +1863,8 @@
    "c": "#D23B2E",
    "a": "#fff",
    "r": "golosinas",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.482 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.454 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7891000248799",
-   "diario": false
-  },
-  {
-   "n": "Suavizante Frescor",
-   "d": "500 ml",
-   "g": "flor",
-   "p": 9063,
-   "k": "pouch",
-   "c": "#8FD0E8",
-   "a": "#fff",
-   "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.642 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "7891150000971",
-   "u": [
-    0.5,
-    "litro"
-   ],
    "diario": false
   },
   {
@@ -2021,7 +1876,7 @@
    "c": "#fff",
    "a": "#3A7BD5",
    "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.751 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.757 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7891150075382"
   },
   {
@@ -2033,7 +1888,7 @@
    "c": "#fff",
    "a": "#C9A640",
    "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.938 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.958 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7891150081239"
   },
   {
@@ -2045,7 +1900,7 @@
    "c": "#5A3420",
    "a": "#fff",
    "r": "desayuno",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.670 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.258 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7898024394181",
    "u": [
     0.35,
@@ -2061,21 +1916,9 @@
    "c": "#fff",
    "a": "#6EA8D8",
    "r": "higiene",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.743 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.748 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
    "ean": "7898422746827",
    "diario": false
-  },
-  {
-   "n": "Puré de papas instantáneo Maggi",
-   "d": "125 g",
-   "g": "papa",
-   "p": 3190,
-   "k": "box",
-   "c": "#D23B2E",
-   "a": "#F2C230",
-   "r": "despensa",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.762 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "8445290993021"
   },
   {
    "n": "Café instantáneo Nescafé Dolca suave",
@@ -2086,8 +1929,9 @@
    "c": "#4B2E1E",
    "a": "#D23B2E",
    "r": "desayuno",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.681 sucursales de CABA y provincia de Buenos Aires · 14/11/2026",
-   "ean": "8445291082137"
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.675 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
+   "ean": "8445291082137",
+   "diario": false
   }
  ]
 }
