@@ -267,8 +267,9 @@
   "c": "#D23B2E",
   "a": "#fff",
   "r": "reposteria",
-  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.644 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
-  "ean": "7622201464882"
+  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.645 sucursales de CABA y provincia de Buenos Aires · 03/12/2026",
+  "ean": "7622201464882",
+  "visto": "2026-12-04"
  },
  "2026-12-06": {
   "n": "Yogur firme Ser de vainilla",
@@ -279,8 +280,9 @@
   "c": "#fff",
   "a": "#7DBE3A",
   "r": "lacteos",
-  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.726 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
-  "ean": "7791337007246"
+  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.748 sucursales de CABA y provincia de Buenos Aires · 03/12/2026",
+  "ean": "7791337007246",
+  "visto": "2026-12-04"
  },
  "2026-12-07": {
   "n": "Hamburguesas Paty clásicas",
@@ -291,8 +293,9 @@
   "c": "#D23B2E",
   "a": "#F2C230",
   "r": "frescos",
-  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.720 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
-  "ean": "7790670050650"
+  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.730 sucursales de CABA y provincia de Buenos Aires · 03/12/2026",
+  "ean": "7790670050650",
+  "visto": "2026-12-04"
  },
  "2026-12-08": {
   "n": "Jabón Dove Cuida y Protege",
@@ -303,8 +306,9 @@
   "c": "#fff",
   "a": "#3A7BD5",
   "r": "higiene",
-  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.757 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
-  "ean": "7891150075382"
+  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.756 sucursales de CABA y provincia de Buenos Aires · 03/12/2026",
+  "ean": "7891150075382",
+  "visto": "2026-12-04"
  },
  "2026-12-09": {
   "n": "Leche entera Tregar larga vida",
@@ -315,8 +319,9 @@
   "c": "#fff",
   "a": "#D23B2E",
   "r": "lacteos",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.184 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
-  "ean": "7793913001822"
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.182 sucursales de CABA y provincia de Buenos Aires · 03/12/2026",
+  "ean": "7793913001822",
+  "visto": "2026-12-04"
  },
  "2026-12-10": {
   "n": "Aromatizante Glade lavanda",
@@ -327,7 +332,24 @@
   "c": "#8a5aa0",
   "a": "#fff",
   "r": "limpieza",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.592 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
-  "ean": "7790520998262"
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.595 sucursales de CABA y provincia de Buenos Aires · 03/12/2026",
+  "ean": "7790520998262",
+  "visto": "2026-12-04"
+ },
+ "2026-12-11": {
+  "n": "Nutella",
+  "d": "350 g",
+  "g": "chocolate",
+  "p": 10998,
+  "k": "jar",
+  "c": "#5A3420",
+  "a": "#fff",
+  "r": "desayuno",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.216 sucursales de CABA y provincia de Buenos Aires · 03/12/2026",
+  "ean": "7898024394181",
+  "u": [
+   0.35,
+   "kilo"
+  ]
  }
 }
