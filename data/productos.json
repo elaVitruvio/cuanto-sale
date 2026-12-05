@@ -2,22 +2,6 @@
  "fecha": "2026-12-04",
  "fuente": "Precios Claros – Base SEPA, Secretaría de Comercio (datos.produccion.gob.ar), CC BY 4.0",
  "agenda": {
-  "2026-12-03": {
-   "n": "Galletitas Chocolinas",
-   "d": "250 g",
-   "g": "chocolate",
-   "p": 2824,
-   "k": "roll",
-   "c": "#6B3A1E",
-   "a": "#3A7BD5",
-   "r": "snacks",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.740 sucursales de CABA y provincia de Buenos Aires · 02/12/2026",
-   "ean": "7790040143234",
-   "u": [
-    0.25,
-    "kilo"
-   ]
-  },
   "2026-12-04": {
    "n": "Yerba Taragüí",
    "d": "1 kg",
@@ -112,6 +96,22 @@
    "r": "alcohol",
    "s": "Precios Claros (SEPA) · precio típico en 7 cadenas · 1.125 sucursales de CABA y provincia de Buenos Aires · 04/12/2026",
    "ean": "7790314063824"
+  },
+  "2026-12-12": {
+   "n": "Agua mineral Villavicencio",
+   "d": "2 L",
+   "g": "ola",
+   "p": 3200,
+   "k": "pet",
+   "c": "#BFE3F2",
+   "a": "#D23B2E",
+   "r": "bebidas",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.719 sucursales de CABA y provincia de Buenos Aires · 04/12/2026",
+   "ean": "7799155000197",
+   "u": [
+    2.0,
+    "litro"
+   ]
   }
  },
  "jugados": [
@@ -120,6 +120,7 @@
   "7790272008394",
   "7790290101602",
   "7790310985526",
+  "7790387013610",
   "7790387015317",
   "7790580131470",
   "7790580138738",

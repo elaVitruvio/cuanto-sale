@@ -268,8 +268,7 @@
   "a": "#fff",
   "r": "reposteria",
   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.645 sucursales de CABA y provincia de Buenos Aires · 04/12/2026",
-  "ean": "7622201464882",
-  "visto": "2026-12-04"
+  "ean": "7622201464882"
  },
  "2026-12-06": {
   "n": "Yogur firme Ser de vainilla",
@@ -282,7 +281,7 @@
   "r": "lacteos",
   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.753 sucursales de CABA y provincia de Buenos Aires · 04/12/2026",
   "ean": "7791337007246",
-  "visto": "2026-12-04"
+  "visto": "2026-12-05"
  },
  "2026-12-07": {
   "n": "Hamburguesas Paty clásicas",
@@ -295,7 +294,7 @@
   "r": "frescos",
   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.746 sucursales de CABA y provincia de Buenos Aires · 04/12/2026",
   "ean": "7790670050650",
-  "visto": "2026-12-04"
+  "visto": "2026-12-05"
  },
  "2026-12-08": {
   "n": "Jabón Dove Cuida y Protege",
@@ -308,7 +307,7 @@
   "r": "higiene",
   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.754 sucursales de CABA y provincia de Buenos Aires · 04/12/2026",
   "ean": "7891150075382",
-  "visto": "2026-12-04"
+  "visto": "2026-12-05"
  },
  "2026-12-09": {
   "n": "Leche entera Tregar larga vida",
@@ -321,7 +320,7 @@
   "r": "lacteos",
   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.178 sucursales de CABA y provincia de Buenos Aires · 04/12/2026",
   "ean": "7793913001822",
-  "visto": "2026-12-04"
+  "visto": "2026-12-05"
  },
  "2026-12-10": {
   "n": "Aromatizante Glade lavanda",
@@ -334,7 +333,7 @@
   "r": "limpieza",
   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.598 sucursales de CABA y provincia de Buenos Aires · 04/12/2026",
   "ean": "7790520998262",
-  "visto": "2026-12-04"
+  "visto": "2026-12-05"
  },
  "2026-12-11": {
   "n": "Vino Toro tinto",
@@ -346,6 +345,23 @@
   "a": "#F2C230",
   "r": "alcohol",
   "s": "Precios Claros (SEPA) · precio típico en 7 cadenas · 1.125 sucursales de CABA y provincia de Buenos Aires · 04/12/2026",
-  "ean": "7790314063824"
+  "ean": "7790314063824",
+  "visto": "2026-12-05"
+ },
+ "2026-12-12": {
+  "n": "Agua mineral Villavicencio",
+  "d": "2 L",
+  "g": "ola",
+  "p": 3200,
+  "k": "pet",
+  "c": "#BFE3F2",
+  "a": "#D23B2E",
+  "r": "bebidas",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.719 sucursales de CABA y provincia de Buenos Aires · 04/12/2026",
+  "ean": "7799155000197",
+  "u": [
+   2.0,
+   "litro"
+  ]
  }
 }
