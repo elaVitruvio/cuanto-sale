@@ -292,8 +292,7 @@
   "a": "#F2C230",
   "r": "frescos",
   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.746 sucursales de CABA y provincia de Buenos Aires · 05/12/2026",
-  "ean": "7790670050650",
-  "visto": "2026-12-06"
+  "ean": "7790670050650"
  },
  "2026-12-08": {
   "n": "Jabón Dove Cuida y Protege",
@@ -304,22 +303,22 @@
   "c": "#fff",
   "a": "#3A7BD5",
   "r": "higiene",
-  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.750 sucursales de CABA y provincia de Buenos Aires · 05/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.742 sucursales de CABA y provincia de Buenos Aires · 07/12/2026",
   "ean": "7891150075382",
-  "visto": "2026-12-06"
+  "visto": "2026-12-07"
  },
  "2026-12-09": {
   "n": "Leche entera Tregar larga vida",
-  "d": "",
+  "d": "1 L",
   "g": "leche",
   "p": 2550,
   "k": "tetra",
   "c": "#fff",
   "a": "#D23B2E",
   "r": "lacteos",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.178 sucursales de CABA y provincia de Buenos Aires · 05/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.175 sucursales de CABA y provincia de Buenos Aires · 07/12/2026",
   "ean": "7793913001822",
-  "visto": "2026-12-06"
+  "visto": "2026-12-07"
  },
  "2026-12-10": {
   "n": "Aromatizante Glade lavanda",
@@ -330,9 +329,9 @@
   "c": "#8a5aa0",
   "a": "#fff",
   "r": "limpieza",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.597 sucursales de CABA y provincia de Buenos Aires · 05/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.589 sucursales de CABA y provincia de Buenos Aires · 07/12/2026",
   "ean": "7790520998262",
-  "visto": "2026-12-06"
+  "visto": "2026-12-07"
  },
  "2026-12-11": {
   "n": "Vino Toro tinto",
@@ -343,9 +342,9 @@
   "c": "#6B1E2E",
   "a": "#F2C230",
   "r": "alcohol",
-  "s": "Precios Claros (SEPA) · precio típico en 7 cadenas · 1.125 sucursales de CABA y provincia de Buenos Aires · 04/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 7 cadenas · 1.118 sucursales de CABA y provincia de Buenos Aires · 07/12/2026",
   "ean": "7790314063824",
-  "visto": "2026-12-05"
+  "visto": "2026-12-07"
  },
  "2026-12-12": {
   "n": "Agua mineral Villavicencio",
@@ -356,13 +355,13 @@
   "c": "#BFE3F2",
   "a": "#D23B2E",
   "r": "bebidas",
-  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.741 sucursales de CABA y provincia de Buenos Aires · 05/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.686 sucursales de CABA y provincia de Buenos Aires · 07/12/2026",
   "ean": "7799155000197",
   "u": [
    2.0,
    "litro"
   ],
-  "visto": "2026-12-06"
+  "visto": "2026-12-07"
  },
  "2026-12-13": {
   "n": "Caldo Knorr de gallina",
@@ -373,7 +372,20 @@
   "c": "#F2C230",
   "a": "#3E8E41",
   "r": "aderezos",
-  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.739 sucursales de CABA y provincia de Buenos Aires · 05/12/2026",
-  "ean": "7794000008540"
+  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.734 sucursales de CABA y provincia de Buenos Aires · 07/12/2026",
+  "ean": "7794000008540",
+  "visto": "2026-12-07"
+ },
+ "2026-12-14": {
+  "n": "Tostadas Riera clásicas",
+  "d": "200 g",
+  "g": "pan",
+  "p": 1989,
+  "k": "pillow",
+  "c": "#F5E6C8",
+  "a": "#8B5A2B",
+  "r": "desayuno",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.675 sucursales de CABA y provincia de Buenos Aires · 07/12/2026",
+  "ean": "7790071090231"
  }
 }
