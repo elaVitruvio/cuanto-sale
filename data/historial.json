@@ -381,42 +381,33 @@
   "a": "#8B5A2B",
   "r": "desayuno",
   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.629 sucursales de CABA y provincia de Buenos Aires · 13/12/2026",
-  "ean": "7790071090231",
-  "visto": "2026-12-13"
+  "ean": "7790071090231"
  },
  "2026-12-15": {
   "n": "Limpiador Procenex Marina",
-  "d": "900 ml",
+  "d": "",
   "g": "ola",
   "p": 2790,
   "k": "jug",
   "c": "#3FA9C9",
   "a": "#fff",
   "r": "limpieza",
-  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.705 sucursales de CABA y provincia de Buenos Aires · 13/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.753 sucursales de CABA y provincia de Buenos Aires · 14/12/2026",
   "ean": "7791130683661",
-  "u": [
-   0.9,
-   "litro"
-  ],
-  "visto": "2026-12-13"
+  "visto": "2026-12-14"
  },
  "2026-12-16": {
   "n": "Aceite de girasol Cocinero",
-  "d": "1,5 L",
+  "d": "",
   "g": "aceite",
   "p": 6925,
   "k": "pet",
   "c": "#F2C230",
   "a": "#3E8E41",
   "r": "aderezos",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.705 sucursales de CABA y provincia de Buenos Aires · 13/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.754 sucursales de CABA y provincia de Buenos Aires · 14/12/2026",
   "ean": "7790060023684",
-  "u": [
-   1.5,
-   "litro"
-  ],
-  "visto": "2026-12-13"
+  "visto": "2026-12-14"
  },
  "2026-12-17": {
   "n": "Crema de leche La Serenísima",
@@ -427,9 +418,9 @@
   "c": "#fff",
   "a": "#1F4FA3",
   "r": "lacteos",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.199 sucursales de CABA y provincia de Buenos Aires · 13/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.238 sucursales de CABA y provincia de Buenos Aires · 14/12/2026",
   "ean": "7790742141309",
-  "visto": "2026-12-13"
+  "visto": "2026-12-14"
  },
  "2026-12-18": {
   "n": "Papas fritas Lay's clásicas",
@@ -440,9 +431,9 @@
   "c": "#F2C230",
   "a": "#D23B2E",
   "r": "snacks",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.706 sucursales de CABA y provincia de Buenos Aires · 13/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.755 sucursales de CABA y provincia de Buenos Aires · 14/12/2026",
   "ean": "7790310985458",
-  "visto": "2026-12-13"
+  "visto": "2026-12-14"
  },
  "2026-12-19": {
   "n": "Salchichas Vienissima",
@@ -453,23 +444,36 @@
   "c": "#E8F0F7",
   "a": "#D23B2E",
   "r": "frescos",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.671 sucursales de CABA y provincia de Buenos Aires · 13/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.711 sucursales de CABA y provincia de Buenos Aires · 14/12/2026",
   "ean": "7790670052401",
-  "visto": "2026-12-13"
+  "visto": "2026-12-14"
  },
  "2026-12-20": {
   "n": "Cynar",
-  "d": "750 ml",
+  "d": "",
   "g": "hoja",
   "p": 14200,
   "k": "bottle",
   "c": "#2F5A2F",
   "a": "#F2C230",
   "r": "alcohol",
-  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.715 sucursales de CABA y provincia de Buenos Aires · 13/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.761 sucursales de CABA y provincia de Buenos Aires · 14/12/2026",
   "ean": "7791200000626",
+  "visto": "2026-12-14"
+ },
+ "2026-12-21": {
+  "n": "Mr. Músculo cocina repuesto",
+  "d": "450 ml · doypack",
+  "g": "destello",
+  "p": 2979,
+  "k": "pouch",
+  "c": "#7DBE3A",
+  "a": "#F2C230",
+  "r": "limpieza",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.586 sucursales de CABA y provincia de Buenos Aires · 14/12/2026",
+  "ean": "7790520998880",
   "u": [
-   0.75,
+   0.45,
    "litro"
   ]
  }
