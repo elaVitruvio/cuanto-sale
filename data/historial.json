@@ -401,7 +401,7 @@
  },
  "2026-12-16": {
   "n": "Aceite de girasol Cocinero",
-  "d": "1,5 L",
+  "d": "",
   "g": "aceite",
   "p": 6925,
   "k": "pet",
@@ -409,12 +409,7 @@
   "a": "#3E8E41",
   "r": "aderezos",
   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.752 sucursales de CABA y provincia de Buenos Aires · 15/12/2026",
-  "ean": "7790060023684",
-  "u": [
-   1.5,
-   "litro"
-  ],
-  "visto": "2026-12-15"
+  "ean": "7790060023684"
  },
  "2026-12-17": {
   "n": "Crema de leche La Serenísima",
@@ -425,9 +420,9 @@
   "c": "#fff",
   "a": "#1F4FA3",
   "r": "lacteos",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.235 sucursales de CABA y provincia de Buenos Aires · 15/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.191 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
   "ean": "7790742141309",
-  "visto": "2026-12-15"
+  "visto": "2026-12-16"
  },
  "2026-12-18": {
   "n": "Papas fritas Lay's clásicas",
@@ -438,9 +433,9 @@
   "c": "#F2C230",
   "a": "#D23B2E",
   "r": "snacks",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.754 sucursales de CABA y provincia de Buenos Aires · 15/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.701 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
   "ean": "7790310985458",
-  "visto": "2026-12-15"
+  "visto": "2026-12-16"
  },
  "2026-12-19": {
   "n": "Salchichas Vienissima",
@@ -451,9 +446,9 @@
   "c": "#E8F0F7",
   "a": "#D23B2E",
   "r": "frescos",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.717 sucursales de CABA y provincia de Buenos Aires · 15/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.673 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
   "ean": "7790670052401",
-  "visto": "2026-12-15"
+  "visto": "2026-12-16"
  },
  "2026-12-20": {
   "n": "Cynar",
@@ -464,13 +459,13 @@
   "c": "#2F5A2F",
   "a": "#F2C230",
   "r": "alcohol",
-  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.759 sucursales de CABA y provincia de Buenos Aires · 15/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.706 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
   "ean": "7791200000626",
   "u": [
    0.75,
    "litro"
   ],
-  "visto": "2026-12-15"
+  "visto": "2026-12-16"
  },
  "2026-12-21": {
   "n": "Mr. Músculo cocina repuesto",
@@ -481,13 +476,13 @@
   "c": "#7DBE3A",
   "a": "#F2C230",
   "r": "limpieza",
-  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.585 sucursales de CABA y provincia de Buenos Aires · 15/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.533 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
   "ean": "7790520998880",
   "u": [
    0.45,
    "litro"
   ],
-  "visto": "2026-12-15"
+  "visto": "2026-12-16"
  },
  "2026-12-22": {
   "n": "Mermelada BC de durazno",
@@ -498,11 +493,24 @@
   "c": "#F7A928",
   "a": "#D23B2E",
   "r": "desayuno",
-  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.758 sucursales de CABA y provincia de Buenos Aires · 15/12/2026",
+  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.705 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
   "ean": "7793360131516",
   "u": [
    0.39,
    "kilo"
-  ]
+  ],
+  "visto": "2026-12-16"
+ },
+ "2026-12-23": {
+  "n": "Antitranspirante Dove Original",
+  "d": "250 ml",
+  "g": "nube",
+  "p": 8459,
+  "k": "aerosol",
+  "c": "#fff",
+  "a": "#C9A640",
+  "r": "higiene",
+  "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.894 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
+  "ean": "7891150081239"
  }
 }
