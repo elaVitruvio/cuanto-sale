@@ -421,8 +421,7 @@
   "a": "#1F4FA3",
   "r": "lacteos",
   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.191 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
-  "ean": "7790742141309",
-  "visto": "2026-12-16"
+  "ean": "7790742141309"
  },
  "2026-12-18": {
   "n": "Papas fritas Lay's clásicas",
@@ -435,7 +434,7 @@
   "r": "snacks",
   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.701 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
   "ean": "7790310985458",
-  "visto": "2026-12-16"
+  "visto": "2026-12-17"
  },
  "2026-12-19": {
   "n": "Salchichas Vienissima",
@@ -448,7 +447,7 @@
   "r": "frescos",
   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.673 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
   "ean": "7790670052401",
-  "visto": "2026-12-16"
+  "visto": "2026-12-17"
  },
  "2026-12-20": {
   "n": "Cynar",
@@ -465,7 +464,7 @@
    0.75,
    "litro"
   ],
-  "visto": "2026-12-16"
+  "visto": "2026-12-17"
  },
  "2026-12-21": {
   "n": "Mr. Músculo cocina repuesto",
@@ -482,7 +481,7 @@
    0.45,
    "litro"
   ],
-  "visto": "2026-12-16"
+  "visto": "2026-12-17"
  },
  "2026-12-22": {
   "n": "Mermelada BC de durazno",
@@ -499,7 +498,7 @@
    0.39,
    "kilo"
   ],
-  "visto": "2026-12-16"
+  "visto": "2026-12-17"
  },
  "2026-12-23": {
   "n": "Antitranspirante Dove Original",
@@ -511,6 +510,19 @@
   "a": "#C9A640",
   "r": "higiene",
   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.894 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
-  "ean": "7891150081239"
+  "ean": "7891150081239",
+  "visto": "2026-12-17"
+ },
+ "2026-12-24": {
+  "n": "Gin Gordon's",
+  "d": "",
+  "g": "hoja",
+  "p": 19500,
+  "k": "bottle",
+  "c": "#CFE8D4",
+  "a": "#D23B2E",
+  "r": "alcohol",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.695 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
+  "ean": "7791250002267"
  }
 }

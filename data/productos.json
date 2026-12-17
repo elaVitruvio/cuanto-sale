@@ -2,22 +2,6 @@
  "fecha": "2026-12-16",
  "fuente": "Precios Claros – Base SEPA, Secretaría de Comercio (datos.produccion.gob.ar), CC BY 4.0",
  "agenda": {
-  "2026-12-15": {
-   "n": "Limpiador Procenex Marina",
-   "d": "900 ml",
-   "g": "ola",
-   "p": 2790,
-   "k": "jug",
-   "c": "#3FA9C9",
-   "a": "#fff",
-   "r": "limpieza",
-   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.753 sucursales de CABA y provincia de Buenos Aires · 14/12/2026",
-   "ean": "7791130683661",
-   "u": [
-    0.9,
-    "litro"
-   ]
-  },
   "2026-12-16": {
    "n": "Aceite de girasol Cocinero",
    "d": "",
@@ -125,11 +109,24 @@
    "r": "higiene",
    "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.894 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
    "ean": "7891150081239"
+  },
+  "2026-12-24": {
+   "n": "Gin Gordon's",
+   "d": "",
+   "g": "hoja",
+   "p": 19500,
+   "k": "bottle",
+   "c": "#CFE8D4",
+   "a": "#D23B2E",
+   "r": "alcohol",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.695 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
+   "ean": "7791250002267"
   }
  },
  "jugados": [
   "7622201464882",
   "7790040143234",
+  "7790060023684",
   "7790070432971",
   "7790071090231",
   "7790272008394",
