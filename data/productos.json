@@ -2,18 +2,6 @@
  "fecha": "2026-12-19",
  "fuente": "Precios Claros – Base SEPA, Secretaría de Comercio (datos.produccion.gob.ar), CC BY 4.0",
  "agenda": {
-  "2026-12-18": {
-   "n": "Papas fritas Lay's clásicas",
-   "d": "85 g",
-   "g": "chip",
-   "p": 4200,
-   "k": "chips",
-   "c": "#F2C230",
-   "a": "#D23B2E",
-   "r": "snacks",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.701 sucursales de CABA y provincia de Buenos Aires · 16/12/2026",
-   "ean": "7790310985458"
-  },
   "2026-12-19": {
    "n": "Salchichas Vienissima",
    "d": "6 u. · 230 g",
@@ -120,6 +108,22 @@
    "r": "lacteos",
    "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.737 sucursales de CABA y provincia de Buenos Aires · 19/12/2026",
    "ean": "7791337008472"
+  },
+  "2026-12-27": {
+   "n": "Mostaza Savora",
+   "d": "250 g",
+   "g": "hoja",
+   "p": 1890,
+   "k": "squeeze",
+   "c": "#F2C230",
+   "a": "#D23B2E",
+   "r": "aderezos",
+   "s": "Precios Claros (SEPA) · precio típico en 9 cadenas · 1.764 sucursales de CABA y provincia de Buenos Aires · 19/12/2026",
+   "ean": "7794000006478",
+   "u": [
+    0.25,
+    "kilo"
+   ]
   }
  },
  "jugados": [
@@ -140,6 +144,7 @@
   "7790580138738",
   "7790580716707",
   "7790670050650",
+  "7790670052401",
   "7790742141309",
   "7791130683661",
   "7791293049502",
