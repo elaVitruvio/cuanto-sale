@@ -2,18 +2,6 @@
  "fecha": "2026-12-20",
  "fuente": "Precios Claros – Base SEPA, Secretaría de Comercio (datos.produccion.gob.ar), CC BY 4.0",
  "agenda": {
-  "2026-12-19": {
-   "n": "Salchichas Vienissima",
-   "d": "6 u. · 230 g",
-   "g": "salchicha",
-   "p": 3450,
-   "k": "vac",
-   "c": "#E8F0F7",
-   "a": "#D23B2E",
-   "r": "frescos",
-   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.714 sucursales de CABA y provincia de Buenos Aires · 17/12/2026",
-   "ean": "7790670052401"
-  },
   "2026-12-20": {
    "n": "Cynar",
    "d": "750 ml",
@@ -128,6 +116,22 @@
     0.25,
     "kilo"
    ]
+  },
+  "2026-12-28": {
+   "n": "Agua mineral Glaciar",
+   "d": "2 L",
+   "g": "ola",
+   "p": 3669,
+   "k": "pet",
+   "c": "#BFE3F2",
+   "a": "#3A7BD5",
+   "r": "bebidas",
+   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.606 sucursales de CABA y provincia de Buenos Aires · 20/12/2026",
+   "ean": "7792931000039",
+   "u": [
+    2.0,
+    "litro"
+   ]
   }
  },
  "jugados": [
@@ -151,6 +155,7 @@
   "7790670052401",
   "7790742141309",
   "7791130683661",
+  "7791200000626",
   "7791293049502",
   "7791337007246",
   "7791337061361",

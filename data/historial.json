@@ -477,8 +477,7 @@
   "u": [
    0.45,
    "litro"
-  ],
-  "visto": "2026-12-20"
+  ]
  },
  "2026-12-22": {
   "n": "Mermelada BC de durazno",
@@ -495,7 +494,7 @@
    0.39,
    "kilo"
   ],
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "2026-12-23": {
   "n": "Antitranspirante Dove Original",
@@ -508,7 +507,7 @@
   "r": "higiene",
   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.801 sucursales de CABA y provincia de Buenos Aires · 20/12/2026",
   "ean": "7891150081239",
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "2026-12-24": {
   "n": "Gin Gordon's",
@@ -525,7 +524,7 @@
    0.7,
    "litro"
   ],
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "2026-12-25": {
   "n": "Yerba Playadito suave",
@@ -537,7 +536,7 @@
   "r": "desayuno",
   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.585 sucursales de CABA y provincia de Buenos Aires · 20/12/2026",
   "ean": "7793704000928",
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "2026-12-26": {
   "n": "Serenito con Rocklets",
@@ -550,7 +549,7 @@
   "r": "lacteos",
   "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.592 sucursales de CABA y provincia de Buenos Aires · 20/12/2026",
   "ean": "7791337008472",
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
  },
  "2026-12-27": {
   "n": "Mostaza Savora",
@@ -567,6 +566,22 @@
    0.25,
    "kilo"
   ],
-  "visto": "2026-12-20"
+  "visto": "2026-12-21"
+ },
+ "2026-12-28": {
+  "n": "Agua mineral Glaciar",
+  "d": "2 L",
+  "g": "ola",
+  "p": 3669,
+  "k": "pet",
+  "c": "#BFE3F2",
+  "a": "#3A7BD5",
+  "r": "bebidas",
+  "s": "Precios Claros (SEPA) · precio típico en 8 cadenas · 1.606 sucursales de CABA y provincia de Buenos Aires · 20/12/2026",
+  "ean": "7792931000039",
+  "u": [
+   2.0,
+   "litro"
+  ]
  }
 }
